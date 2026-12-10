@@ -1,0 +1,10 @@
+body { margin: 0; background: #111a2e; color: #ece6da; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { font-size: 2rem; margin: 0 0 8px; color: #f3b24a; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+a { color: #f3b24a; }
+.lead { font-size: 1.1rem; }
+.date { color: #a9a294; margin-top: 0; }
+.links { margin-top: 32px; }
+hr { border: 0; border-top: 1px solid #2b3550; margin: 40px 0 24px; }
+code { background: #1c2640; padding: 1px 5px; border-radius: 4px; }
